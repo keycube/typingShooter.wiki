@@ -1,10 +1,10 @@
 # The Word List
 
 Every typing game needs a word list to work with.<br>
-In this case, the list comes from [UNIX words](https://en.wikipedia.org/wiki/Words_(Unix)), and was externally split into multiple files, one per word length, for a total of 24 files. <br>
-The first one only has individual letters, and the last one only has a single word, `electroencephalography's`.
+In this case, the list comes from [UNIX words](https://en.wikipedia.org/wiki/Words_(Unix)), and was externally split into multiple files, one per word length, for a total of 23 files. <br>
+The first one only has individual letters, and the last one only has a single word, `electroencephalographic`.
 <br>
-The 24 files were originally text files, but were converted into CSV files with only their number as the first parameter, like so: 
+The 23 files were originally text files, but were converted into CSV files with only their number as the first parameter, like so: 
 ```csv
 1,abandonment
 2,abasement's
