@@ -19,10 +19,13 @@ Cette sélection nous permet donc de voir les vertices, les edges ou les faces d
 Lorsque l'on sélectionne un objet ou une partie de ce même objet Blender nous propose une interface rétractable regroupant: la position de l'objet ou la position de l'élément de l'objet sélectionné (locale ou globale), la rotation de l'objet ou de l'élément ainsi que sa taille. Ces valeurs peuvent être modifiées aisément sans avoir besoin de retourner dans le compartiment des valeurs de l'objet.
 
 ### 4 - Arborescence du projet
+Pour se repérer dans un projet complexe il est utile d'avoir une arborescence de projet contenant moult objets stockables dans des collections, ceci est fort utile pour stocker des "backups" de certains éléments qui vont être modifiés, ces dossier peuvent être cachés et ne plus être visible dans l'éditeur de sorte a avoir un espace de travail épuré.
 
 ### 5 - Repère
+Le Répère est un objets servant de point d'origine pour certaines actions comme créer un nouvel objet. Ce dernier sera matérialisé à la position du repère. Il sert également a diverses fonctionnalités que nous aborderont plus tard.
 
 ### 6 - Origine de l'objet
+Chaque objet dispose d'une origine (symbolisé par un point orange)
 
 ### 7 - Les Modifiers
 
