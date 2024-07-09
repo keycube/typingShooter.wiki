@@ -79,3 +79,4 @@ Recoil is done in the `Tick` function, so an explanation is needed.
 When `Fire()` executes, it sets `RecoilAmount` to the value corresponding to the number of correct letters.\
 Then, `Tick` moves the model of the gun in space using and modifying the variables `RecoilMovementCurrent` and `RecoilMovementMult`.\
 The calculation can be found in detail [here](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Private/k3ShooterCharacter.cpp#L71)
+
