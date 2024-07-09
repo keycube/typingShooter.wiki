@@ -14,6 +14,22 @@ FWordList, as its name suggests, is made to hold multiple `FWord`s, however it s
 The data table holding the `FWord`s. No check is made to ensure this Data Table actually holds `FWord`s.
 #### `int WordLength`
 The length of all the `FWord`s in `WordList`. Again, no check is made to ensure this - such an operation would be quite expensive anyways.
+## [FWave](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Public/Wave.h#L14)
+FWave represents a pre-entered Wave of enemies, meaning this structure is only used when data is manually entered and insterted in a data table.
+### Properties
+#### `TArray<TSubclassOf<Ak3ShooterEnemyBase>> Enemies`
+The enemies that will spawn in the wave, in order.
+#### `float MinimumTimeToSpawn`
+and 
+#### `float MaximumTimeToSpawn`
+are used to determine the time between enemies spawn.
+## [FEnemy](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Public/Wave.h#L32)
+This class is used as a "wrapper" to EnemyBase to allow an arbitrary points value on an enemy, which will be used in the procedural wave generation once the pre-entered `FWave`s run out.
+### Properties
+#### `TSubclassOf<Ak3ShooterEnemyBase> Enemy`
+The enemy to spawn in the wave.
+#### `float Points`
+How much points the enemy is worth. This is not used at all when calculating score, only when doing calculations for procedural wave generation.
 # Classes
 ## [k3ShooterGameInstance](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/k3ShooterGameInstance.h)
 The base class for the Game Instance. It allows easy access to the word database by other classes.
