@@ -42,4 +42,40 @@ Returns a random word in the database with the corresponding length.
 #### `TArray<FWordList> WordLists`
 The word database itself. While freely accessible, it's recommended to use [GetRandomWordOfLength](#fstring-getrandomwordoflengthint-length) instead.\
 Other properties are values that need to be preserved through level transitions.
-
+## [k3ShooterCharacter](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Public/k3ShooterCharacter.h)
+The class responsible for handling everything around the main character - typing, health, money, shooting animation, etc.
+### Functions
+#### `void Hurt(float DamageTaken)`
+This function is called whenever the player needs to lose damage, so it can be called by itself or by any enemies.
+#### `void OnAnyKeyPress(FKey key)`
+This is a **protected** function, however it needs to be explained due to its involvement in everything.\
+This function checks if the key pressed is alphabetical, and if so, it compares the letter typed to the next letter in the target word.\
+Depending on the context, this might be different. As an example, this does not happen if we are in the shop, and handling the key press is left to the shop itself.\
+Another example is when you complete a word : then the word resets and the gun fire animation starts.
+#### `void Fire()`
+This function starts the gun animation and deals damage to the nearest enemy. For more information on how damage is dealt, please check [this page](https://github.com/keycube/k3Shooter/wiki/Player-and-Enemies-damage-details).
+#### `void GetNewTargetWord()`
+As the name suggests, this resets the target word using the function provided by the game instance.
+#### `void ToggleShop()`
+Rotates the player around so the camera is facing the shop.
+#### `Actor* GetNearestEnemy()`
+This is a **protected** function. It is used by Fire and returns the nearest enemy, or `nullptr` if no suitable actor was found.
+#### `FString GetCurrentWordProgress()`
+This function is used by the User Interface Widget to show colored text on successful/missed letters.
+### Properties 
+#### `FString TargetWord`
+The word that the player has to type.
+#### `FString Typed`
+The word that the player currently typed. Will never exceed the length of `TargetWord`.
+#### `int Health`
+#### `float Money`
+The health points (HP) and money the player currently has. The player dies if HP is equal to or under 0, after which the scene changes to a leaderboard.
+#### `float MoneyGain`
+A multiplier on money won by killing enemies.
+#### `float DamagePerLetter`
+A multiplier on damage dealt on enemies per correct letter.
+### Recoil
+Recoil is done in the `Tick` function, so an explanation is needed.
+When `Fire()` executes, it sets `RecoilAmount` to the value corresponding to the number of correct letters.\
+Then, `Tick` moves the model of the gun in space using and modifying the variables `RecoilMovementCurrent` and `RecoilMovementMult`.\
+The calculation can be found in detail [here](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Private/k3ShooterCharacter.cpp#L71)
