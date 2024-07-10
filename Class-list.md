@@ -1,5 +1,6 @@
 This page's goal is to provide a comprehensive list of the useful C++ classes within this project.\
-Please do note that every function and property in this page is declared as public in the code, unless explicitly stated.
+Please do note that every function and property in this page is declared as public in the code, unless explicitly stated.\
+This does not have every single property or function from every class, redundant stuff is excluded and built-in functions (like Tick, BeginPlay, etc) are excluded as well, unless heavy logic is done in them.
 
 # Structures
 ## [FWord](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Public/Word.h#L14)
@@ -31,7 +32,7 @@ The enemy to spawn in the wave.
 #### `float Points`
 How much points the enemy is worth. This is not used at all when calculating score, only when doing calculations for procedural wave generation.
 # Classes
-## [k3ShooterGameInstance](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/k3ShooterGameInstance.h)
+## [Ak3ShooterGameInstance](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/k3ShooterGameInstance.h)
 The base class for the Game Instance. It allows easy access to the word database by other classes.
 ### Functions
 #### `void PopulateList(TArray<FWordList> ListOfFWordList)`
@@ -42,7 +43,7 @@ Returns a random word in the database with the corresponding length.
 #### `TArray<FWordList> WordLists`
 The word database itself. While freely accessible, it's recommended to use [GetRandomWordOfLength](#fstring-getrandomwordoflengthint-length) instead.\
 Other properties are values that need to be preserved through level transitions.
-## [k3ShooterCharacter](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Public/k3ShooterCharacter.h)
+## [Ak3ShooterCharacter](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Public/k3ShooterCharacter.h)
 The class responsible for handling everything around the main character - typing, health, money, shooting animation, etc.
 ### Functions
 #### `void Hurt(float DamageTaken)`
@@ -101,3 +102,54 @@ Multiplier for the damage dealt to the player. default 1.0
 A simple AI controller class that will just load a BehaviorTree and run it. In this case, the behavior tree just runs a [Uk3ShooterTaskNodeMoveToPlayer](#Uk3ShooterTaskNodeMoveToPlayer) node.
 ## [Uk3ShooterTaskNodeMoveToPlayer](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Public/k3ShooterTaskNodeMoveToPlayer.h)
 Despite being named like so, this task node doesn't actually move to the player and leaves this to the "Move To" tree node. All this does is set a blackboard variable to the player position.
+## [Ak3ShooterShop](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Public/k3ShooterShop.h)
+Object used to handle interactions regarding the shop - it acts as a proxy between the player character and the shop items.
+### Functions
+#### `void OnKeyPress(TCHAR key)`
+Called by [Ak3ShooterCharacter](#Ak3ShooterCharacter), this handles the key presses differently than the player, however checking if the key pressed is alphabetic is done by the character so this is already a guarantee. \
+After typing a letter, if the word typed corresponds to one of the Shop Items, it tries to buy it.
+#### `bool IsWordStart(FString start, FString complete)`
+A StartsWith implementation for FString, used by OnKeyPress to compare words.
+### Properties
+#### `FString Typed`
+The currently typed word. It can't be something that isn't the start of an item.
+#### `Array<Ak3ShooterShopItem*> Items`
+The items registered in the shop. This array fills itself with all items in the scene on BeginPlay.
+## [Ak3ShooterShopItem](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Public/k3ShooterShopItem.h)
+Items that will appear in shop. This is the base class for an item, it shouldn't be used by itself.
+### Functions
+#### `void TryBuy()`
+Checks if the player has enough money to buy the item, then calls Buy() if so
+#### `void Buy()`
+This is a **private** function. This doesn't do any checks and runs the effect of the item immediately. This is not implemented in the base class and needs to be in child classes.
+### Properties
+#### `FString Word`
+The word that needs to be typed to buy the item.
+#### `int Price`
+The price of the item.
+## [Ak3ShooterEnemySpawner](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Public/k3ShooterEnemySpawner.h)
+This is the enemy spawner object, both in logic and on the map. It's the class that loads pre-entered waves, but it's also the class that procedurally generates waves.
+### Functions
+#### `void Tick(float DeltaTime)`
+This is an override on the built-in Tick function, all the spawning logic is done in there. For more information on that, you can check the [dedicated page](https://github.com/keycube/k3Shooter/wiki/Enemy-Waves), but in short, we check if the player is on a break (= at the end of a wave and all enemies dead), if not, we check if it's time to spawn an enemy yet, and if so we spawn an enemy according to the data.
+#### `TSubclassOf<Ak3ShooterEnemyBase> GetRandomEnemyWithRemainingPoints(float* Points)`
+Used for procedural wave generation. Gets a random enemy from the list, based on how many points are left for enemy spawn. More info on waves available [here](https://github.com/keycube/k3Shooter/wiki/Enemy-Waves).
+### Properties
+#### `UDataTable* Waves`
+The DataTable object with the pre-entered waves info. The waves are `FWave`s.
+#### `UBoxComponent* SpawnZone`
+The zone in which enemies are allowed to spawn. They will spawn at a random point within the bounds of the box.
+#### `bool IsOnBreak`
+True if we're on a break, else False.
+#### `float BreakTime`
+Time left before the break ends. Decreases in Tick according to DeltaTime.
+#### `int WaveNumber`
+Current wave number.
+#### `FWave* CurrentWave`
+Current wave. Only used when in waves with pre-entered wave data.
+#### `float NextSpawnIn` 
+Time until next enemy spawn.
+#### `float WavePoints`
+Current points of this wave, used for procedural generation.
+#### `TArray<FEnemy> Enemies`
+The enemies available to use for procedural wave generation.
