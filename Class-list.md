@@ -79,4 +79,25 @@ Recoil is done in the `Tick` function, so an explanation is needed.
 When `Fire()` executes, it sets `RecoilAmount` to the value corresponding to the number of correct letters.\
 Then, `Tick` moves the model of the gun in space using and modifying the variables `RecoilMovementCurrent` and `RecoilMovementMult`.\
 The calculation can be found in detail [here](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Private/k3ShooterCharacter.cpp#L71)
-
+## [Ak3ShooterEnemyBase](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Public/k3ShooterEnemyBase.h)
+The base class for all enemies. Contains a handful of functions as well as some properties that will alter the enemy's behavior when set.
+### Functions
+#### `Ak3ShooterCharacter* GetPlayer()`
+Gets the player. This function is only expensive the first time, as a variable is set and reused for all subsequent calls.
+#### `void ResetToDefaultValues()`
+Resets some properties to default values. This is not done in the base class and has to be implemented in the child classes, if needed. Called on BeginPlay
+#### `void OnDeath()`
+Same as above, this has to be implemented in the child classes if needed, however the base version gives money to the player, so child classes need to call super or implement that another way. Called when the enemy dies, before it's destroyed, so no need to call Destroy() here.
+### Properties
+#### `float CurrentHealth`
+The enemy's current health. default 10.0
+#### `float MovementSpeed`
+The enemy's movement speed multiplier. This is applied on the Character Movement's movement speed, as this class derives from ACharacter. default 0.0
+#### `float MoneyValue`
+Money gained when defeating the enemy (by default, can be changed in OnDeath). default 0.0
+#### `float DamageMultiplier`
+Multiplier for the damage dealt to the player. default 1.0
+## [Ak3ShooterEnemyAIController](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Public/k3ShooterEnemyAIController.h)
+A simple AI controller class that will just load a BehaviorTree and run it. In this case, the behavior tree just runs a [Uk3ShooterTaskNodeMoveToPlayer](#Uk3ShooterTaskNodeMoveToPlayer) node.
+## [Uk3ShooterTaskNodeMoveToPlayer](https://github.com/keycube/k3Shooter/blob/main/Source/k3Shooter/Public/k3ShooterTaskNodeMoveToPlayer.h)
+Despite being named like so, this task node doesn't actually move to the player and leaves this to the "Move To" tree node. All this does is set a blackboard variable to the player position.
