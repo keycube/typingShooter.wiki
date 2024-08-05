@@ -25,36 +25,51 @@ Pour se repérer dans un projet complexe il est utile d'avoir une arborescence d
 Le Répère est un objets servant de point d'origine pour certaines actions comme créer un nouvel objet. Ce dernier sera matérialisé à la position du repère. Il sert également a diverses fonctionnalités que nous aborderont plus tard.
 
 ### 6 - Origine de l'objet
-Chaque objet dispose d'une origine (symbolisé par un point orange)
+Chaque objet dispose d'une origine (symbolisé par un point orange), lorsque un déplacement ou une rotation d'un objet est effectué, elle a pour origine de modification l'origine de l'objet.
 
 ### 7 - Les Modifiers
 
 ### 8 - le mode X-Ray
+Via la commande ALT+Z, il est possible de voir a travers les objets, ceci peut être utile pour voir les vertices a l'intérieur des objets, ou difficiles a voir.
 
 ### 9 - Sélection du mode de travail
+Il existe plusieurs modes de travail, certain pour manipuler les objets comme le "modeling" (système de modélisation standard) ou le "sculpting" (système de modélisation utilisé comme pour sculpter des formes). D'autres modes de travails servent pour de multiples situations: créations de textures (shading), peindre des textures (texture painting), gérer les animations (animation) etc. Pour ce projet nous avons utilisé seulement: layout, uv editing et shading.
 
 ### 10 - Le Mode Snap
+Le mode snap agit comme un aimant, une fois l'option activée, il est possible de déplacer des objets ou des parties d'objets de sorte a ce qu'ils puissent se coller a des formes, d'autres objets ou d'autres surfaces.
 
 ### 11 - Proportional editing
+Lorsque cette option est activée, il est possible de modifier des parties d'objets de sorte a ce que tout les élément près de la zone générée avec une taille modulable via la molette suivent la modification effectuée.
 
 ### 12 - L'outil Spin
+L'outil spin permet une rotation d'un objet autour du repère en créant un nombre d'itération prédéfinie de ce même objet.
 
 # Modeling
+La base de ce travail repose sur la création des objets 3Ds. Pour cela on utilise le mode de travail layout qui a la même utilité que le mode de travail modeling.
 
 ## The Letter Gun
-Pour l'arme a feu, il a fallu une arme en premier lieu symétrique, pour cela on utilise
 
+### Forme de base
+Pour l'arme a feu, il a fallu une arme en premier lieu symétrique, pour cela on utilise un modifier qui s'appelle "Mirror", ce dernier permet d'effectuer une symétrie sur un axe précis. Par la suite, rien n'est compliqué, il a suffit de partir sur une base de cube coupée en 2 de sorte a ce que l'autre coté soit le miroir et d'ensuite le prolonger et changer la forme de sorte a pouvoir créer l'arme a feu.
+
+### Le Canon
+
+### Le Viseur
+
+
+## Gate
 
 ## Pillar
 
 
-## Gate
+
+# Shading
 
 
 
 # UV editing
 
-# Shading
+
 
 
 
