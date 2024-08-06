@@ -29,6 +29,15 @@ Chaque objet dispose d'une origine (symbolisé par un point orange), lorsque un 
 
 ### 7 - Les Modifiers
 
+#### Miror
+
+
+#### Boolean
+
+Le modifier "Boolean" s'applique sur un objet et demande un autre objet de référence, ces 2 derniers vont devoir réagir entre eux en fonction des 3 options proposées, intersect permettant de ne garder que les endroits d'intersection entre les 2 objets, union permettant de faire une fusion des 2 objets et différence permettant de retirer les endroits d'intersection entre les 2 objets.
+![Modifier Boolean](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdocs.blender.org%2Fmanual%2Ffr%2F4.0%2Fmodeling%2Fmodifiers%2Fgenerate%2Fbooleans.html&psig=AOvVaw2DgZbIA8rre5Qz8znqTVYK&ust=1723019228558000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCID1mvv434cDFQAAAAAdAAAAABAE)
+
+
 ### 8 - le mode X-Ray
 Via la commande ALT+Z, il est possible de voir a travers les objets, ceci peut être utile pour voir les vertices a l'intérieur des objets, ou difficiles a voir.
 
@@ -53,8 +62,12 @@ La base de ce travail repose sur la création des objets 3Ds. Pour cela on utili
 Pour l'arme a feu, il a fallu une arme en premier lieu symétrique, pour cela on utilise un modifier qui s'appelle "Mirror", ce dernier permet d'effectuer une symétrie sur un axe précis. Par la suite, rien n'est compliqué, il a suffit de partir sur une base de cube coupée en 2 de sorte a ce que l'autre coté soit le miroir et d'ensuite le prolonger et changer la forme de sorte a pouvoir créer l'arme a feu.
 
 ### Le Canon
+Pour le cannon il me suffit d'ajouter un cilindre que je vais devoir accrocher au reste de l'arme. Pour cela nous avions eu une première approche qui est de sélectionner les 2 models et effectuer la commande Ctrl+J. Cependant, cette option fusionne mal les 2 objets, cette fusion ne supprime pas les éléments qui vont s'imbriquer à l'intérieur d'un des objets, ce qui crée des vertices en plus ne servant à rien et cela n'est pas optimisé pour être ensuite importé dans le jeu. 
+
+Pour cela nous allons utiliser, le modifier "Boolean" sur l'arme a feu avec comme objet de cible le viseur, ce dernier possède 3 options, intersect, union et différence. Nous allons utiliser l'option union qui va fusionner les 2 formes choisies en changeant leur disposition de sorte a ne pas avoir de vertices en trop à l'intérieur de l'objet.
 
 ### Le Viseur
+Pour le viseur, nous nous sommes contenté de créer la forme souhaitée mais il fallait faire en sorte a ce que ce nouvel objet fusionne avec l'objet de l'arme grace au modifier "Boolean" en option union.
 
 
 ## Gate
