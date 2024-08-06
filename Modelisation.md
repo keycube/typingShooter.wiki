@@ -35,8 +35,8 @@ Chaque objet dispose d'une origine (symbolisé par un point orange), lorsque un 
 #### Boolean
 
 Le modifier "Boolean" s'applique sur un objet et demande un autre objet de référence, ces 2 derniers vont devoir réagir entre eux en fonction des 3 options proposées, intersect permettant de ne garder que les endroits d'intersection entre les 2 objets, union permettant de faire une fusion des 2 objets et différence permettant de retirer les endroits d'intersection entre les 2 objets.
-![Modifier Boolean](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdocs.blender.org%2Fmanual%2Ffr%2F4.0%2Fmodeling%2Fmodifiers%2Fgenerate%2Fbooleans.html&psig=AOvVaw2DgZbIA8rre5Qz8znqTVYK&ust=1723019228558000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCID1mvv434cDFQAAAAAdAAAAABAE)
 
+![Modifier Boolean](https://docs.blender.org/manual/fr/4.0/_images/modeling_modifiers_generate_booleans_panel.png)
 
 ### 8 - le mode X-Ray
 Via la commande ALT+Z, il est possible de voir a travers les objets, ceci peut être utile pour voir les vertices a l'intérieur des objets, ou difficiles a voir.
