@@ -30,7 +30,15 @@ Chaque objet dispose d'une origine (symbolisé par un point orange), lorsque un 
 ### 7 - Les Modifiers
 
 #### Miror
+Le modifier Miror sert à créer une copie parfaite avec l’objet en pleine symétrie en fonction d’un axe ou plusieur axe avec comme centre l’origine de l’objet ou même un autre objet. 
 
+## Subdivision Surface
+
+Le modifier Subdivision Surface permet de sectionner les faces des objets en plusieures itérations mais également en arrondissant les formes au même passage. Il suffit d’effectuer un Shift+E sur les edges qu’on a besoin de garder “non arrondi” si on désire garder une forme spéciale ou non.
+
+## Decimate
+
+Le modifier Decimate réduit le nombre de vertices et de faces d’un objet tout en essayant de garder  sa même forme.
 
 #### Boolean
 
@@ -69,12 +77,28 @@ Pour cela nous allons utiliser, le modifier "Boolean" sur l'arme a feu avec comm
 ### Le Viseur
 Pour le viseur, nous nous sommes contenté de créer la forme souhaitée mais il fallait faire en sorte a ce que ce nouvel objet fusionne avec l'objet de l'arme grace au modifier "Boolean" en option union.
 
+## Pillar
+Le pilier est sans doute le model le plus complexe du jeu car ce dernier est composé d’un grand nombre d’éléments fusionnés, la difficulté à été surtout de le rendre beau mais surtout peu demandant pour le jeu.
+
+### Structure de base
+
+La structure est très simple. En effet cette dernière n’est qu’un cube aplatit puis extrude du bas vers le haut avec des variations de largeur. Cependant des éléments du pilier se trouve être incurvé, cet effet a été possible grâce au modifier “subdivision surface” cependant le pilier s’est retrouvé avec beaucoup plus de vertices que prévu. Étant une forme simple, il était facile de la régler avec l’option _auto merge_ me permettant de supprimer les vertices inutiles et placés en trop.
+
+### Socle diamant
+
+La forme du socle en diamant n’a pas été complexe, l’utilisation du modifier boolean a suffit a le créer aisément. La complexité s’est trouvé dans le fait de le fixer au pilier. En effet le déplacer à la main aurait généré un travail peu professionnel. Il m’a fallu donc changer l’origine de mon objet au centre de la face que je voulais coller au piler pour ensuite utiliser l’outil snap qui m’a permis d’accrocher mon socle sur le pilier à la hauteur de mon choix et surtout avec le bon angle. Par la suite il m’a fallu utiliser l'outil spin pour créer une itération a 90° autour du pilier pour créer une forme sur le coté et ensuite utiliser le modifier Miror de sorte à le placer sur les 4 faces du pilier.
+
+### Le crane
+
+Le crane à été de loin la forme la plus complexe. Pour cela il m’a fallu créer un model par défaut qui est celui d’une tête de singe (blender peut se montrer… particulier). Cette même tête une fois coupée en 2 avec la bouche et les oreilles retirées ainsi qu’avec le modifier miror, a été une base solide pour créer le crane. Par la suite il m’a suffit d’utiliser la fonctionnalité **Étireur de l’infini** pour le modeler comme mon bon plaisir. Une fois les formes réalisées du haut du crane, je crée des dents avec pour base une sphère et je fusionne les éléments. Cependant lors du processus, j’ai utilisé de nombreux modifiers Subdivision surface ce qui a créé un objet possédant une trop grande quantité de vertices. L’objet étant bien trop complexe l’option merge together n’était pas envisageable. Donc j’ai utilisé le modifier decimate qui a l’inverse de Subdivision Surface, va réduire le nombre de vertices au minimum possible en gardant le plus possible la forme souhaitée, les vertices sont cependant posés de manière quelque peu aléatoire mais cela ne pose pas de réel problème vu que cet objet restera un élément de décors et ne subira pas d’animations. 
+
+### Le porte flamme
+
+Le porte flamme possède la forme singulière de la flèche, cette dernière est tout bonnement réalisée en 2D puis extrude en 3D. Cette technique est très régulièrement utilisée dans la création de modèles 3D
 
 ## Gate
 
-## Pillar
-
-
+La porte au fond du jeu n’est pas du tout complexe loin de là, c’est juste un objets auquel on aurait appliqué le modifier miror.
 
 # Shading
 
