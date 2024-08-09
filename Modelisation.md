@@ -101,7 +101,58 @@ Le porte flamme possède la forme singulière de la flèche, cette dernière est
 La porte au fond du jeu n’est pas du tout complexe loin de là, c’est juste un objets auquel on aurait appliqué le modifier miror.
 
 # Shading
+Puisque les modèles sont réalisé il nous faut lui attribuer une texture, pour cela 2 options s'offrent a nous: prendre des textures déjà disponible sur le web, ces dernières sont libre de droit et gratuites mais il est difficiles de les manier comme a notre bon plaisir, ou créer nos propres textures procédurales, cette méthode est complexe et demande un apprentissage sur les nodes textures de blender. Nous allons prendre cette dernière option.
 
+Pour le jeu nous utilisons 3 textures: des briques et 2 textures de pierres, une lisse (stone) et une granuleuse (sandstone).
+
+Dans cette partie, nous allons vous expliquer comment fonctionne le principe de shading dans blender.
+
+## Basics
+Avant de créer une texture, il nous faut faire le shading qui seront en format BSDF. Ces dernières possèdes des valeurs spécifiques tel que sa couleur, son metalness et sa roughness ainsi que son normal.
+
+### Metalness
+Metalness, étant compris entre 0 et 1 permet de savoir si notre shading se rapproche plus d'une couleur terne s'apparentant a du plastique (proche du 0) ou d'une couleur métalique (proche du 1).
+
+### Roughness
+Roughness, étant compris entre 0 et 1 permet de savoir si notre shading reflète la lumière, cette dernière dépend de notre metalness, plus ce dernier est proche du 1, plus les changements de la roughness seront visible. Plus la roughness se rapproche du 1, plus elle réfléchira la lumière.
+
+### Normal
+Normal influençent la façon dont la lumière interagit avec les surfaces pour créer des effets d'ombre et de lumière. Un bon réglage des normals est essentiel pour obtenir un rendu réaliste, car il affecte directement le shading et la perception des formes dans la scène 3D.
+
+## Nodes
+Pour faire les shading, il m'a fallu comprendre les nodes a utiliser.
+
+### Color Ramp
+La Color Ramp dans Blender permet de créer un dégradé de couleurs entre deux ou plusieurs points, que l'on peut utiliser pour contrôler et personnaliser la transition des couleurs sur un matériau. Elle est souvent utilisée pour ajuster les effets de texture, comme les ombres ou la diffusion, en fonction de valeurs telles que la position, la lumière ou d'autres paramètres.
+
+![image](https://github.com/user-attachments/assets/ff426b16-ce30-4c5c-b5cb-734360cd6820)
+
+
+
+### Bump
+Le Bump dans Blender simule des détails de surface, comme des bosses ou des creux, en modifiant la façon dont la lumière interagit avec une surface sans changer sa forme réelle. Cela permet de créer des textures plus complexes et réalistes sans augmenter le nombre de polygones d'un objet. Il est possible d'augmenter la puissance de cette enffet en augmentant la strength.
+
+![image](https://github.com/user-attachments/assets/2a4262a8-c896-4240-b67f-ff3391f8b422)
+
+
+### Musgrave Texture
+La Musgrave Texture dans Blender est un type de texture procédurale qui génère des motifs complexes et organiques, comme des terrains, des nuages ou des bruits naturels. Elle permet de créer des effets de surface variés et détaillés, en ajustant des paramètres tels que l'échelle, le contraste, et le type de bruit.
+![image](https://github.com/user-attachments/assets/79b2c146-d3b8-4c31-84e6-62a9c9908e30)
+
+
+### Noise Texture
+La Noise Texture dans Blender est une texture procédurale qui crée un motif aléatoire de points, souvent utilisé pour ajouter des irrégularités ou du détail à un matériau. Elle sert à générer des effets comme du grain, de la rugosité ou des variations subtiles dans les surfaces pour rendre les objets plus réalistes.
+![image](https://github.com/user-attachments/assets/4dc92818-5b25-48b0-99d6-3d4daeaa92b0)
+
+
+###  Voronoi Texture
+La Voronoi Texture dans Blender génère un motif de cellules ou de "taches", basé sur des points répartis de manière aléatoire, rappelant des motifs naturels comme des veines de marbre ou de la peau de reptile. Elle est utilisée pour créer des textures organiques et variées, avec des paramètres ajustables pour contrôler la taille et l'apparence des cellules.
+![image](https://github.com/user-attachments/assets/1c7aa8b3-3e11-446a-8032-6b621da9a7f2)
+
+
+### Texture Coordinate
+Le Texture Coordinate dans Blender fournit les informations sur la position des textures sur un objet, déterminant comment elles sont appliquées et orientées. Il permet de choisir différents types de coordonnées, comme UV, objet, ou monde, pour mieux contrôler l'apparence et l'alignement des textures sur les surfaces 3D.
+![image](https://github.com/user-attachments/assets/87428d29-97d7-4824-bb1c-1193269490c7)
 
 
 # UV editing
