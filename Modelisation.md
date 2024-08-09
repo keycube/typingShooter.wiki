@@ -32,11 +32,11 @@ Chaque objet dispose d'une origine (symbolisé par un point orange), lorsque un 
 #### Miror
 Le modifier Miror sert à créer une copie parfaite avec l’objet en pleine symétrie en fonction d’un axe ou plusieur axe avec comme centre l’origine de l’objet ou même un autre objet. 
 
-## Subdivision Surface
+#### Subdivision Surface
 
 Le modifier Subdivision Surface permet de sectionner les faces des objets en plusieures itérations mais également en arrondissant les formes au même passage. Il suffit d’effectuer un Shift+E sur les edges qu’on a besoin de garder “non arrondi” si on désire garder une forme spéciale ou non.
 
-## Decimate
+#### Decimate
 
 Le modifier Decimate réduit le nombre de vertices et de faces d’un objet tout en essayant de garder  sa même forme.
 
