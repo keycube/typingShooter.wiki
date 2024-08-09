@@ -137,21 +137,25 @@ Le Bump dans Blender simule des détails de surface, comme des bosses ou des cre
 
 ### Musgrave Texture
 La Musgrave Texture dans Blender est un type de texture procédurale qui génère des motifs complexes et organiques, comme des terrains, des nuages ou des bruits naturels. Elle permet de créer des effets de surface variés et détaillés, en ajustant des paramètres tels que l'échelle, le contraste, et le type de bruit.
+
 ![image](https://github.com/user-attachments/assets/79b2c146-d3b8-4c31-84e6-62a9c9908e30)
 
 
 ### Noise Texture
 La Noise Texture dans Blender est une texture procédurale qui crée un motif aléatoire de points, souvent utilisé pour ajouter des irrégularités ou du détail à un matériau. Elle sert à générer des effets comme du grain, de la rugosité ou des variations subtiles dans les surfaces pour rendre les objets plus réalistes.
+
 ![image](https://github.com/user-attachments/assets/4dc92818-5b25-48b0-99d6-3d4daeaa92b0)
 
 
 ###  Voronoi Texture
 La Voronoi Texture dans Blender génère un motif de cellules ou de "taches", basé sur des points répartis de manière aléatoire, rappelant des motifs naturels comme des veines de marbre ou de la peau de reptile. Elle est utilisée pour créer des textures organiques et variées, avec des paramètres ajustables pour contrôler la taille et l'apparence des cellules.
+
 ![image](https://github.com/user-attachments/assets/1c7aa8b3-3e11-446a-8032-6b621da9a7f2)
 
 
 ### Texture Coordinate
 Le Texture Coordinate dans Blender fournit les informations sur la position des textures sur un objet, déterminant comment elles sont appliquées et orientées. Il permet de choisir différents types de coordonnées, comme UV, objet, ou monde, pour mieux contrôler l'apparence et l'alignement des textures sur les surfaces 3D.
+
 ![image](https://github.com/user-attachments/assets/87428d29-97d7-4824-bb1c-1193269490c7)
 
 
