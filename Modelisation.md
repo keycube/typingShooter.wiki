@@ -158,10 +158,20 @@ Le Texture Coordinate dans Blender fournit les informations sur la position des 
 
 ![image](https://github.com/user-attachments/assets/87428d29-97d7-4824-bb1c-1193269490c7)
 
+### Brick Texture
+Le node Brick Texture dans Blender crée un motif de briques répétitif, avec des paramètres ajustables pour la taille, la couleur, et le motif des joints. Il est utilisé pour simuler des surfaces de briques ou de pavés, permettant de personnaliser l'apparence des matériaux architecturaux dans les scènes 3D.
+
+![](https://docs.blender.org/manual/en/latest/_images/node-types_ShaderNodeTexBrick.webp)
 
 # UV editing
+Nous voilà avec des modèles complets mais notre travail ne s'achève pas là. En important les modèles 3D sur unreal en un format .FBX, ces derniers peuvent se retrouver avec des faces inversées, c'est a dire que ces dernières sont invisible a l'extérieur de l'objet mais visible a l'intérieur car oui les texture ne sont affiché que d'un seul coté de chaque faces de l'objets. Pour cela il nous faut juste recalculer les "normals" qui permettent de remettre toutes les textures a l'extérieur.
+
+Mais malgré cela un autre problème se pose devant nous, ce dernier est que nos shading ne peuvent pas être importé dans unreal car ce dernier n'interprète pas les color ramp. Il va nous falloir "bake" nos textures, ce qui veut dire que nous allons créer un format .png de la couleur, de la roughness, ainsi que des normals pour en créer une texture. 
+
+Pour celà ils nous faut créer les uv de nos objets, ce qui veut dire qu'il va falloir étaler notre objet tel un cube que l'on étalerait en son patron. Pour celà nous utilisons un "Smart Uv Project" qui va s'occuper de cela pour nous. Puis nous allons "bake" les coleurs, les roughness, ainsi que des normals sur des .png différents pour ensuite pouvoir les importer sur unreal.
 
 
+![image](https://github.com/user-attachments/assets/34a2ef3a-8d38-44bb-bd2a-74454e25c2d1)
 
 
 
