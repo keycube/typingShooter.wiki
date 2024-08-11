@@ -1,174 +1,174 @@
 # Presentation
-Pour ce projet, j'ai eu besoin d'apprendre la modélisation 3D et pour cela j'ai utilisé Blender, un logiciel de création 3D permettant la création de A à Z d'un modèle 3D allant jusqu’à la création d'un décors entier 3D.
+For this project, I needed to learn 3D modeling and for this I used Blender, a 3D creation software allowing the creation of a 3D model from A to Z up to the creation of a entire 3D decors.
 
-Lors de cet apprentissage j'ai eu l'occasion d'apprendre le modeling, la création de la forme désirée a partir d'un forme de base, le sculpting, la création d'une forme désirée en sculptant dans une forme, le shading, l'application d'un shader donnant une couleur et une texture à l’objet souhaité et l'UV editing permettant de mapper une image 2D servant de texture sur une surface 3D
+During this apprenticeship I had the opportunity to learn modeling, the creation of the desired shape from a basic shape, sculpting, the creation of a desired shape by sculpting into a shape, shading , the application of a shader giving a color and a texture to the desired object and UV editing allowing a 2D image serving as a texture to be mapped onto a 3D surface
 
-Avant de commencer je vais me permettre de vous montrer l'interface de Blender de sorte a expliquer son utilisation et ses fonctionnalités.
+Before starting I will take the liberty of showing you the Blender interface in order to explain its use and its functionalities.
 
 ![explication Blender](https://github.com/keycube/k3Shooter/assets/124257952/ac638776-66ee-4802-8ad9-6ccd79dac205)
 
-### 1 - Mode de Sélection
-Lorsque l'on souhaite modifier une forme via le modeling, cette dernière peut être modifiée via plusieurs façon. Étant dans un univers 3D on sait que chaque forme possède des faces appelées _faces_, composée par des arrêtes appelées _edges_, composées par 2 points appelées _vertices_
+### 1 - Selection mode
+When you want to modify a shape via modeling, it can be modified in several ways. Being in a 3D universe we know that each shape has faces called _faces_, composed by edges called _edges_, composed by 2 points called _vertices_
 
-Cette sélection nous permet donc de voir les vertices, les edges ou les faces de notre objets et donc de les modifier, il peut arriver de changer de mode de sélection en fonction de ce que l'on souhaite réaliser.
+This selection therefore allows us to see the vertices, edges or faces of our objects and therefore to modify them. It may happen that we change the selection mode depending on what we wish to achieve.
 
-### 2 - Repère des axes
-Étant dans un domaine en 3 dimensions, il nous faut savoir nous repérer, c'est pour cela que nous avons cette girouette nous permettant de connaitre les positions de l'axes x (représenté par un axe rouge), y (représenté par un axe vert) et z (représenté par un axe bleu). Il nous est également possible d'adopter le champs de vision d'un axes de sortes a en voir que 2 et donc a modifier par exemples des éléments sur ces 2 axes seulement.
+### 2 - Axis marker
+Being in a 3-dimensional domain, we need to know how to find our way, that's why we have this weather vane allowing us to know the positions of the x axes (represented by a red axis), y (represented by a green) and z (represented by a blue axis). It is also possible for us to adopt the field of vision of one axis so that we can see only 2 and therefore modify, for example, elements on these 2 axes only.
 
-### 3 - Valeurs de l'élément sélectionné
-Lorsque l'on sélectionne un objet ou une partie de ce même objet Blender nous propose une interface rétractable regroupant: la position de l'objet ou la position de l'élément de l'objet sélectionné (locale ou globale), la rotation de l'objet ou de l'élément ainsi que sa taille. Ces valeurs peuvent être modifiées aisément sans avoir besoin de retourner dans le compartiment des valeurs de l'objet.
+### 3 - Values ​​of selected item
+When we select an object or part of this same object Blender offers us a retractable interface grouping: the position of the object or the position of the element of the selected object (local or global), the rotation of the object or element as well as its size. These values ​​can be easily modified without needing to return to the object's values ​​compartment.
 
-### 4 - Arborescence du projet
-Pour se repérer dans un projet complexe il est utile d'avoir une arborescence de projet contenant moult objets stockables dans des collections, ceci est fort utile pour stocker des "backups" de certains éléments qui vont être modifiés, ces dossier peuvent être cachés et ne plus être visible dans l'éditeur de sorte a avoir un espace de travail épuré.
+### 4 - Project tree
+To find your way around a complex project it is useful to have a project tree containing many objects that can be stored in collections, this is very useful for storing "backups" of certain elements that are going to be modified, these folders can be hidden and not no longer be visible in the editor so as to have a clean workspace.
 
-### 5 - Repère
-Le Répère est un objets servant de point d'origine pour certaines actions comme créer un nouvel objet. Ce dernier sera matérialisé à la position du repère. Il sert également a diverses fonctionnalités que nous aborderont plus tard.
+### 5 - Landmark
+The Landmark is an object serving as a point of origin for certain actions such as creating a new object. The latter will be materialized at the position of the marker. It also serves various functions that we will discuss later.
 
-### 6 - Origine de l'objet
-Chaque objet dispose d'une origine (symbolisé par un point orange), lorsque un déplacement ou une rotation d'un objet est effectué, elle a pour origine de modification l'origine de l'objet.
+### 6 - Object origin
+Each object has an origin (symbolized by an orange dot), when a movement or rotation of an object is carried out, it has the origin of modification as the origin of the object.
 
-### 7 - Les Modifiers
+### 7 - Modifiers
 
 #### Miror
-Le modifier Miror sert à créer une copie parfaite avec l’objet en pleine symétrie en fonction d’un axe ou plusieur axe avec comme centre l’origine de l’objet ou même un autre objet. 
+The Miror modifier is used to create a perfect copy with the object in full symmetry according to an axis or several axes with the origin of the object or even another object as the center.
 
 #### Subdivision Surface
 
-Le modifier Subdivision Surface permet de sectionner les faces des objets en plusieures itérations mais également en arrondissant les formes au même passage. Il suffit d’effectuer un Shift+E sur les edges qu’on a besoin de garder “non arrondi” si on désire garder une forme spéciale ou non.
+The Subdivision Surface modifier allows you to section the faces of objects in several iterations but also by rounding the shapes in the same pass. Simply perform a Shift+E on the edges that you need to keep “unrounded” if you want to keep a special shape or not.
 
 #### Decimate
 
-Le modifier Decimate réduit le nombre de vertices et de faces d’un objet tout en essayant de garder  sa même forme.
+The Decimate modifier reduces the number of vertices and faces of an object while trying to keep its shape the same.
 
 #### Boolean
 
-Le modifier "Boolean" s'applique sur un objet et demande un autre objet de référence, ces 2 derniers vont devoir réagir entre eux en fonction des 3 options proposées, intersect permettant de ne garder que les endroits d'intersection entre les 2 objets, union permettant de faire une fusion des 2 objets et différence permettant de retirer les endroits d'intersection entre les 2 objets.
+The "Boolean" modifier applies to an object and requests another reference object, the latter 2 will have to react to each other according to the 3 options proposed, intersect allowing only the places of intersection between the 2 objects to be kept, union allowing to merge the 2 objects and difference allowing to remove the places of intersection between the 2 objects.
 
 ![Modifier Boolean](https://docs.blender.org/manual/fr/4.0/_images/modeling_modifiers_generate_booleans_panel.png)
 
-### 8 - le mode X-Ray
-Via la commande ALT+Z, il est possible de voir a travers les objets, ceci peut être utile pour voir les vertices a l'intérieur des objets, ou difficiles a voir.
+### 8 - X-Ray mode
+Via the ALT+Z command, it is possible to see through objects, this can be useful for seeing vertices inside objects, or difficult to see.
 
-### 9 - Sélection du mode de travail
-Il existe plusieurs modes de travail, certain pour manipuler les objets comme le "modeling" (système de modélisation standard) ou le "sculpting" (système de modélisation utilisé comme pour sculpter des formes). D'autres modes de travails servent pour de multiples situations: créations de textures (shading), peindre des textures (texture painting), gérer les animations (animation) etc. Pour ce projet nous avons utilisé seulement: layout, uv editing et shading.
+### 9 - Selection of working mode
+There are several working modes, some for manipulating objects such as "modeling" (standard modeling system) or "sculpting" (modeling system used to sculpt shapes). Other working modes are used for multiple situations: creating textures (shading), painting textures (texture painting), managing animations (animation) etc. For this project we only used: layout, uv editing and shading.
 
-### 10 - Le Mode Snap
-Le mode snap agit comme un aimant, une fois l'option activée, il est possible de déplacer des objets ou des parties d'objets de sorte a ce qu'ils puissent se coller a des formes, d'autres objets ou d'autres surfaces.
+### 10 - Snap mode
+Snap mode acts like a magnet, once the option is activated, it is possible to move objects or parts of objects so that they can stick to shapes, other objects or others. surfaces.
 
 ### 11 - Proportional editing
-Lorsque cette option est activée, il est possible de modifier des parties d'objets de sorte a ce que tout les élément près de la zone générée avec une taille modulable via la molette suivent la modification effectuée.
+When this option is activated, it is possible to modify parts of objects so that all the elements near the area generated with a size adjustable via the wheel follow the modification made.
 
-### 12 - L'outil Spin
-L'outil spin permet une rotation d'un objet autour du repère en créant un nombre d'itération prédéfinie de ce même objet.
+### 12 - Spin tool
+The spin tool allows a rotation of an object around the mark by creating a number of predefined iterations of this same object.
 
 # Modeling
-La base de ce travail repose sur la création des objets 3Ds. Pour cela on utilise le mode de travail layout qui a la même utilité que le mode de travail modeling.
+The basis of this work is the creation of 3D objects. For this we use the layout working mode which has the same usefulness as the modeling working mode.
 
 ## The Letter Gun
 
 ### Forme de base
-Pour l'arme a feu, il a fallu une arme en premier lieu symétrique, pour cela on utilise un modifier qui s'appelle "Mirror", ce dernier permet d'effectuer une symétrie sur un axe précis. Par la suite, rien n'est compliqué, il a suffit de partir sur une base de cube coupée en 2 de sorte a ce que l'autre coté soit le miroir et d'ensuite le prolonger et changer la forme de sorte a pouvoir créer l'arme a feu.
+For the firearm, we needed a weapon that was primarily symmetrical, for this we used a modifier called "Mirror", the latter allows you to achieve symmetry on a specific axis. Afterwards, nothing is complicated, all you have to do is start with a cube base cut in two so that the other side is the mirror and then extend it and change the shape so that you can create the firearm.
 
-### Le Canon
-Pour le cannon il me suffit d'ajouter un cilindre que je vais devoir accrocher au reste de l'arme. Pour cela nous avions eu une première approche qui est de sélectionner les 2 models et effectuer la commande Ctrl+J. Cependant, cette option fusionne mal les 2 objets, cette fusion ne supprime pas les éléments qui vont s'imbriquer à l'intérieur d'un des objets, ce qui crée des vertices en plus ne servant à rien et cela n'est pas optimisé pour être ensuite importé dans le jeu. 
+### The Canon
+For the cannon I just need to add a cylinder that I will have to attach to the rest of the weapon. For this we had a first approach which is to select the 2 models and perform the Ctrl+J command. However, this option poorly merges the 2 objects, this merger does not delete the elements which will nest inside one of the objects, which creates additional vertices that are of no use and this is not optimized to then be imported into the game.
 
-Pour cela nous allons utiliser, le modifier "Boolean" sur l'arme a feu avec comme objet de cible le viseur, ce dernier possède 3 options, intersect, union et différence. Nous allons utiliser l'option union qui va fusionner les 2 formes choisies en changeant leur disposition de sorte a ne pas avoir de vertices en trop à l'intérieur de l'objet.
+For this we will use "Boolean" modifier on the firearm with the sight as target object, the latter has 3 options, intersect, union and difference. We will use the union option which will merge the 2 chosen shapes by changing their arrangement so as not to have excess vertices inside the object.
 
-### Le Viseur
-Pour le viseur, nous nous sommes contenté de créer la forme souhaitée mais il fallait faire en sorte a ce que ce nouvel objet fusionne avec l'objet de l'arme grace au modifier "Boolean" en option union.
+### Scope
+For the viewfinder, we simply created the desired shape but we had to ensure that this new object merged with the weapon object thanks to the "Boolean" modifier in the union option.
 
 ## Pillar
-Le pilier est sans doute le model le plus complexe du jeu car ce dernier est composé d’un grand nombre d’éléments fusionnés, la difficulté à été surtout de le rendre beau mais surtout peu demandant pour le jeu.
+The pillar is undoubtedly the most complex model in the game because it is made up of a large number of merged elements, the difficulty was mainly to make it beautiful but above all not very demanding for the game.
 
 ### Structure de base
 
-La structure est très simple. En effet cette dernière n’est qu’un cube aplatit puis extrude du bas vers le haut avec des variations de largeur. Cependant des éléments du pilier se trouve être incurvé, cet effet a été possible grâce au modifier “subdivision surface” cependant le pilier s’est retrouvé avec beaucoup plus de vertices que prévu. Étant une forme simple, il était facile de la régler avec l’option _auto merge_ me permettant de supprimer les vertices inutiles et placés en trop.
+The structure is very simple. In fact the latter is just a cube flattened then extruded from bottom to top with variations in width. However, elements of the pillar happen to be curved, this effect was possible thanks to the “subdivision surface” modifier, however the pillar ended up with many more vertices than expected. Being a simple shape, it was easy to adjust it with the _auto merge_ option allowing me to remove unnecessary and overplaced vertices.
 
-### Socle diamant
+### Diamond base
 
-La forme du socle en diamant n’a pas été complexe, l’utilisation du modifier boolean a suffit a le créer aisément. La complexité s’est trouvé dans le fait de le fixer au pilier. En effet le déplacer à la main aurait généré un travail peu professionnel. Il m’a fallu donc changer l’origine de mon objet au centre de la face que je voulais coller au piler pour ensuite utiliser l’outil snap qui m’a permis d’accrocher mon socle sur le pilier à la hauteur de mon choix et surtout avec le bon angle. Par la suite il m’a fallu utiliser l'outil spin pour créer une itération a 90° autour du pilier pour créer une forme sur le coté et ensuite utiliser le modifier Miror de sorte à le placer sur les 4 faces du pilier.
+The shape of the diamond base was not complex, using the boolean modifier was enough to create it easily. The complexity lay in attaching it to the pillar. In fact, moving it by hand would have generated unprofessional work. I therefore had to change the origin of my object to the center of the face that I wanted to stick to the pillar and then use the snap tool which allowed me to hang my base on the pillar at the height of my choice and above all with the right angle. Subsequently I had to use the spin tool to create a 90° iteration around the pillar to create a shape on the side and then use the Miror modifier so as to place it on the 4 faces of the pillar.
 
-### Le crane
+### The Skull
 
-Le crane à été de loin la forme la plus complexe. Pour cela il m’a fallu créer un model par défaut qui est celui d’une tête de singe (blender peut se montrer… particulier). Cette même tête une fois coupée en 2 avec la bouche et les oreilles retirées ainsi qu’avec le modifier miror, a été une base solide pour créer le crane. Par la suite il m’a suffit d’utiliser la fonctionnalité **Étireur de l’infini** pour le modeler comme mon bon plaisir. Une fois les formes réalisées du haut du crane, je crée des dents avec pour base une sphère et je fusionne les éléments. Cependant lors du processus, j’ai utilisé de nombreux modifiers Subdivision surface ce qui a créé un objet possédant une trop grande quantité de vertices. L’objet étant bien trop complexe l’option merge together n’était pas envisageable. Donc j’ai utilisé le modifier decimate qui a l’inverse de Subdivision Surface, va réduire le nombre de vertices au minimum possible en gardant le plus possible la forme souhaitée, les vertices sont cependant posés de manière quelque peu aléatoire mais cela ne pose pas de réel problème vu que cet objet restera un élément de décors et ne subira pas d’animations. 
+The skull was by far the most complex shape. For this I had to create a default model which is that of a monkey's head (blender can be… peculiar). This same head once cut in 2 with the mouth and ears removed as well as with the modified mirror, was a solid base to create the skull. Afterwards, I just had to use the Proportional editing functionality to shape it as I pleased. Once the shapes are made from the top of the skull, I create teeth with a sphere as a base and I merge the elements. However during the process, I used many Surface Subdivision modifiers which created an object with too many vertices. The object being far too complex, the merge together option was not possible. So I used the decimate modifier which is the opposite of Subdivision Surface, will reduce the number of vertices to the minimum possible while keeping the desired shape as much as possible, the vertices are however placed in a somewhat random manner but this does not pose a problem. real problem given that this object will remain a decorative element and will not undergo animations.
 
-### Le porte flamme
+### The flame holder
 
-Le porte flamme possède la forme singulière de la flèche, cette dernière est tout bonnement réalisée en 2D puis extrude en 3D. Cette technique est très régulièrement utilisée dans la création de modèles 3D
+The flame holder has the unique shape of the arrow, the latter is simply made in 2D then extruded in 3D. This technique is very regularly used in the creation of 3D models.
 
 ## Gate
 
-La porte au fond du jeu n’est pas du tout complexe loin de là, c’est juste un objets auquel on aurait appliqué le modifier miror.
+The door at the back of the game is not at all complex far from it, it is just an object to which we would have applied the mirror modifier.
 
 # Shading
-Puisque les modèles sont réalisé il nous faut lui attribuer une texture, pour cela 2 options s'offrent a nous: prendre des textures déjà disponible sur le web, ces dernières sont libre de droit et gratuites mais il est difficiles de les manier comme a notre bon plaisir, ou créer nos propres textures procédurales, cette méthode est complexe et demande un apprentissage sur les nodes textures de blender. Nous allons prendre cette dernière option.
+Since the models are created we need to assign a texture to it, for this 2 options are available to us: take textures already available on the web, the latter are free of rights and free but it is difficult transform it to our will, or create our own procedural textures, this method is complex and requires learning on blender texture nodes. We will take the latter option.
 
-Pour le jeu nous utilisons 3 textures: des briques et 2 textures de pierres, une lisse (stone) et une granuleuse (sandstone).
+For the game we use 3 textures: bricks and 2 stone textures, one smooth (stone) and one grainy (sandstone).
 
-Dans cette partie, nous allons vous expliquer comment fonctionne le principe de shading dans blender.
+In this part, we will explain to you how the shading principle works in blender.
 
 ## Basics
-Avant de créer une texture, il nous faut faire le shading qui seront en format BSDF. Ces dernières possèdes des valeurs spécifiques tel que sa couleur, son metalness et sa roughness ainsi que son normal.
+Before creating a texture, we need to do the shading which will be in BSDF format. The latter have specific values ​​such as its color, its metalness and its roughness as well as its normal.
 
 ### Metalness
-Metalness, étant compris entre 0 et 1 permet de savoir si notre shading se rapproche plus d'une couleur terne s'apparentant a du plastique (proche du 0) ou d'une couleur métalique (proche du 1).
+Metalness, being between 0 and 1, allows us to know if our shading is closer to a dull color resembling plastic (close to 0) or a metallic color (close to 1).
 
 ### Roughness
-Roughness, étant compris entre 0 et 1 permet de savoir si notre shading reflète la lumière, cette dernière dépend de notre metalness, plus ce dernier est proche du 1, plus les changements de la roughness seront visible. Plus la roughness se rapproche du 1, plus elle réfléchira la lumière.
+Roughness, being between 0 and 1, allows us to know if our shading reflects light, the latter depends on our metalness, the closer the latter is to 1, the more the changes in roughness will be visible. The closer the roughness is to 1, the more it will reflect light.
 
 ### Normal
-Normal influençent la façon dont la lumière interagit avec les surfaces pour créer des effets d'ombre et de lumière. Un bon réglage des normals est essentiel pour obtenir un rendu réaliste, car il affecte directement le shading et la perception des formes dans la scène 3D.
+Normal influence the way light interacts with surfaces to create light and shadow effects. A good adjustment of normals is essential to obtain a realistic rendering, because it directly affects the shading and the perception of shapes in the 3D scene.
 
 ## Nodes
-Pour faire les shading, il m'a fallu comprendre les nodes a utiliser.
+To do the shading, I had to understand the nodes to use.
 
 ### Color Ramp
-La Color Ramp dans Blender permet de créer un dégradé de couleurs entre deux ou plusieurs points, que l'on peut utiliser pour contrôler et personnaliser la transition des couleurs sur un matériau. Elle est souvent utilisée pour ajuster les effets de texture, comme les ombres ou la diffusion, en fonction de valeurs telles que la position, la lumière ou d'autres paramètres.
+The Color Ramp in Blender allows you to create a color gradient between two or more points, which can be used to control and customize the color transition on a material. It is often used to adjust texture effects, such as shadows or diffusion, based on values ​​such as position, light, or other parameters.
 
 ![image](https://github.com/user-attachments/assets/ff426b16-ce30-4c5c-b5cb-734360cd6820)
 
 
 
 ### Bump
-Le Bump dans Blender simule des détails de surface, comme des bosses ou des creux, en modifiant la façon dont la lumière interagit avec une surface sans changer sa forme réelle. Cela permet de créer des textures plus complexes et réalistes sans augmenter le nombre de polygones d'un objet. Il est possible d'augmenter la puissance de cette enffet en augmentant la strength.
+Bump in Blender simulates surface details, like bumps or dips, by changing the way light interacts with a surface without changing its actual shape. This allows you to create more complex and realistic textures without increasing the number of polygons in an object. It is possible to increase the power of this effect by increasing the strength.
 
 ![image](https://github.com/user-attachments/assets/2a4262a8-c896-4240-b67f-ff3391f8b422)
 
 
 ### Musgrave Texture
-La Musgrave Texture dans Blender est un type de texture procédurale qui génère des motifs complexes et organiques, comme des terrains, des nuages ou des bruits naturels. Elle permet de créer des effets de surface variés et détaillés, en ajustant des paramètres tels que l'échelle, le contraste, et le type de bruit.
+The Musgrave Texture in Blender is a type of procedural texture that generates complex and organic patterns, such as terrain, clouds or natural noises. It allows you to create varied and detailed surface effects, by adjusting parameters such as scale, contrast, and noise type.
 
 ![image](https://github.com/user-attachments/assets/79b2c146-d3b8-4c31-84e6-62a9c9908e30)
 
 
 ### Noise Texture
-La Noise Texture dans Blender est une texture procédurale qui crée un motif aléatoire de points, souvent utilisé pour ajouter des irrégularités ou du détail à un matériau. Elle sert à générer des effets comme du grain, de la rugosité ou des variations subtiles dans les surfaces pour rendre les objets plus réalistes.
+The Noise Texture in Blender is a procedural texture that creates a random pattern of dots, often used to add irregularities or detail to a material. It is used to generate effects such as grain, roughness or subtle variations in surfaces to make objects more realistic.
 
 ![image](https://github.com/user-attachments/assets/4dc92818-5b25-48b0-99d6-3d4daeaa92b0)
 
 
 ###  Voronoi Texture
-La Voronoi Texture dans Blender génère un motif de cellules ou de "taches", basé sur des points répartis de manière aléatoire, rappelant des motifs naturels comme des veines de marbre ou de la peau de reptile. Elle est utilisée pour créer des textures organiques et variées, avec des paramètres ajustables pour contrôler la taille et l'apparence des cellules.
+Voronoi Texture in Blender generates a pattern of cells or "spots", based on randomly distributed dots, reminiscent of natural patterns like marble veins or reptile skin. It is used to create organic and varied textures, with adjustable parameters to control the size and appearance of cells.
 
 ![image](https://github.com/user-attachments/assets/1c7aa8b3-3e11-446a-8032-6b621da9a7f2)
 
 
 ### Texture Coordinate
-Le Texture Coordinate dans Blender fournit les informations sur la position des textures sur un objet, déterminant comment elles sont appliquées et orientées. Il permet de choisir différents types de coordonnées, comme UV, objet, ou monde, pour mieux contrôler l'apparence et l'alignement des textures sur les surfaces 3D.
+The Texture Coordinate in Blender provides information about the position of textures on an object, determining how they are applied and oriented. It allows you to choose different types of coordinates, such as UV, object, or world, to better control the appearance and alignment of textures on 3D surfaces.
 
 ![image](https://github.com/user-attachments/assets/87428d29-97d7-4824-bb1c-1193269490c7)
 
 ### Brick Texture
-Le node Brick Texture dans Blender crée un motif de briques répétitif, avec des paramètres ajustables pour la taille, la couleur, et le motif des joints. Il est utilisé pour simuler des surfaces de briques ou de pavés, permettant de personnaliser l'apparence des matériaux architecturaux dans les scènes 3D.
+The Brick Texture node in Blender creates a repeating brick pattern, with adjustable parameters for size, color, and joint pattern. It is used to simulate brick or paver surfaces, allowing you to customize the appearance of architectural materials in 3D scenes.
 
 ![](https://docs.blender.org/manual/en/latest/_images/node-types_ShaderNodeTexBrick.webp)
 
 # UV editing
-Nous voilà avec des modèles complets mais notre travail ne s'achève pas là. En important les modèles 3D sur unreal en un format .FBX, ces derniers peuvent se retrouver avec des faces inversées, c'est a dire que ces dernières sont invisible a l'extérieur de l'objet mais visible a l'intérieur car oui les texture ne sont affiché que d'un seul coté de chaque faces de l'objets. Pour cela il nous faut juste recalculer les "normals" qui permettent de remettre toutes les textures a l'extérieur.
+Here we are with complete models but our work does not end there. By importing the 3D models to unreal in a .FBX format, they can end up with inverted faces, that is to say that the latter are invisible outside the object but visible inside because yes the texture are only displayed on one side of each face of the object. To do this we just need to recalculate the "normals" which allow us to put all the textures back outside.
 
-Mais malgré cela un autre problème se pose devant nous, ce dernier est que nos shading ne peuvent pas être importé dans unreal car ce dernier n'interprète pas les color ramp. Il va nous falloir "bake" nos textures, ce qui veut dire que nous allons créer un format .png de la couleur, de la roughness, ainsi que des normals pour en créer une texture. 
+But despite this another problem arises before us, the latter is that our shading cannot be imported into unreal because the latter does not interpret the color ramp. We will need to "bake" our textures, which means that we will create a .png format of the color, the roughness, as well as the normals to create a texture.
 
-Pour celà ils nous faut créer les uv de nos objets, ce qui veut dire qu'il va falloir étaler notre objet tel un cube que l'on étalerait en son patron. Pour celà nous utilisons un "Smart Uv Project" qui va s'occuper de cela pour nous. Puis nous allons "bake" les coleurs, les roughness, ainsi que des normals sur des .png différents pour ensuite pouvoir les importer sur unreal.
+For this we need to create the UVs of our objects, which means that we will have to spread out our object like a cube that we would spread out in its pattern. For this we use a “Smart Uv Project” which will take care of this for us. Then we will "bake" the colors, the roughness, as well as the normals on different .pngs to then be able to import them into unreal.
 
 
 ![image](https://github.com/user-attachments/assets/34a2ef3a-8d38-44bb-bd2a-74454e25c2d1)
